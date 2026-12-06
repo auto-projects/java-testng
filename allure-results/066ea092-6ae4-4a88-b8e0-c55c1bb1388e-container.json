@@ -1,0 +1,1 @@
+{"uuid":"066ea092-6ae4-4a88-b8e0-c55c1bb1388e","name":"api.tests.BaseApiTest.setup","children":["c2988246-6857-48a8-b60a-33d9dada68a1"],"description":"","befores":[{"name":"setup","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1795373588798,"stop":1795373589341}],"afters":[],"start":1795373588798,"stop":1795373589341}
